@@ -1,0 +1,6 @@
+node_modules
+.turbo
+apps/server/.env
+apps/web/.env.local
+apps/.env
+*.log
